@@ -1,0 +1,39 @@
+experiment:
+  name: baseline0
+  seed: 1337
+  output_root: runs
+
+data:
+  panic_root: panic
+  split: val
+  cityscapes_root: cityscapes
+  cityscapes_split: train
+
+model:
+  # Options: simple_texture | all_known | oracle_val
+  name: simple_texture
+  threshold: 0.22
+  min_component_size: 64
+  unknown_bins: 8
+  smooth_size: 9
+
+evaluation:
+  enabled: true
+
+visualization:
+  enabled: true
+  num_samples: 12
+
+submission:
+  create_zip: true
+  zip_name: submission.zip
+  # Challenge pages have used both "semantic" and "semantics" in text.
+  # Keep "semantic" by default and switch here if needed.
+  semantic_folder_name: semantic
+  info:
+    model_name: baseline0_simple_texture
+    link_to_paper: ""
+    link_to_code: ""
+    network_params: ""
+    gflops: ""
+    use_ood_data: "no"

@@ -1,0 +1,5 @@
+panic/
+runs/
+__pycache__/
+*.pyc
+*.pdf
